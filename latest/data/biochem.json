@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "id": "riken-https://www.riken.jp/press/2026/20261202_2/index.html",
+      "category": "biochem",
+      "title": "人工冬眠で変わる腸内細菌のバランス",
+      "link": "https://www.riken.jp/press/2026/20261202_2/index.html",
+      "source": "理化学研究所",
+      "date": "2026-12-02"
+    },
+    {
       "id": "riken-https://www.riken.jp/press/2026/20261127_1/index.html",
       "category": "biochem",
       "title": "エタノール処理で植物が塩害に強くなる仕組みを解明",
@@ -23,14 +31,6 @@
       "link": "https://www.riken.jp/press/2026/20261119_1/index.html",
       "source": "理化学研究所",
       "date": "2026-11-19"
-    },
-    {
-      "id": "riken-https://www.riken.jp/press/2026/20261114_1/index.html",
-      "category": "biochem",
-      "title": "脳オルガノイドを用いた遺伝性てんかんの病態解明",
-      "link": "https://www.riken.jp/press/2026/20261114_1/index.html",
-      "source": "理化学研究所",
-      "date": "2026-11-14"
     }
   ]
 }

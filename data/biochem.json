@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "id": "riken-https://www.riken.jp/press/2026/20261204_1/index.html",
+      "category": "biochem",
+      "title": "遺伝子情報から細胞の特徴を予測",
+      "link": "https://www.riken.jp/press/2026/20261204_1/index.html",
+      "source": "理化学研究所",
+      "date": "2026-12-04"
+    },
+    {
       "id": "riken-https://www.riken.jp/press/2026/20261202_2/index.html",
       "category": "biochem",
       "title": "人工冬眠で変わる腸内細菌のバランス",
@@ -23,14 +31,6 @@
       "link": "https://www.riken.jp/press/2026/20261126_2/index.html",
       "source": "理化学研究所",
       "date": "2026-11-26"
-    },
-    {
-      "id": "riken-https://www.riken.jp/press/2026/20261119_1/index.html",
-      "category": "biochem",
-      "title": "狙ったタンパク質の上でだけスイッチオンする光触媒",
-      "link": "https://www.riken.jp/press/2026/20261119_1/index.html",
-      "source": "理化学研究所",
-      "date": "2026-11-19"
     }
   ]
 }

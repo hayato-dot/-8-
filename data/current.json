@@ -1,36 +1,36 @@
 {
   "articles": [
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6605055?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6605104?source=rss",
       "category": "current",
-      "title": "ロシア核研究施設で火災 5人死亡",
-      "link": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
+      "title": "プーチン氏 米開催G20出席見送り",
+      "link": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6605102?source=rss",
+      "category": "current",
+      "title": "核禁条約の再検討会議 宣言採択",
+      "link": "https://news.yahoo.co.jp/pickup/6605102?source=rss",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6605092?source=rss",
+      "category": "current",
+      "title": "出産基本単価 50万円台半ばで検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
       "source": "Yahoo!ニュース",
       "date": "2026-12-04"
     },
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6605047?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6605107?source=rss",
       "category": "current",
-      "title": "住宅密集地で火災 大阪・藤井寺",
-      "link": "https://news.yahoo.co.jp/pickup/6605047?source=rss",
+      "title": "ホンダ社長に49歳の四竈氏昇格へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
       "source": "Yahoo!ニュース",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6605046?source=rss",
-      "category": "current",
-      "title": "国民民主党 浅野哲副代表を処分へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6605041?source=rss",
-      "category": "current",
-      "title": "横須賀市長が辞職願「心身限界」",
-      "link": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     }
   ]
 }

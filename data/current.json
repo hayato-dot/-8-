@@ -1,36 +1,36 @@
 {
   "articles": [
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6605221?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6605342?source=rss",
       "category": "current",
-      "title": "九州で記録的大雨 午後も厳重警戒",
-      "link": "https://news.yahoo.co.jp/pickup/6605221?source=rss",
+      "title": "九州北部 再び警報級の大雨に警戒",
+      "link": "https://news.yahoo.co.jp/pickup/6605342?source=rss",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6605315?source=rss",
+      "category": "current",
+      "title": "墜落機は別米機が誤って捕捉 米軍",
+      "link": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
       "source": "Yahoo!ニュース",
       "date": "2026-12-06"
     },
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6605205?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6605338?source=rss",
       "category": "current",
-      "title": "建設や医療にAI重点導入 政府案",
-      "link": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
+      "title": "福岡刺殺 強盗殺人の疑いで再逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6605338?source=rss",
       "source": "Yahoo!ニュース",
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6605210?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6605339?source=rss",
       "category": "current",
-      "title": "AI大手2社 ネットの脆弱性に声明",
-      "link": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
+      "title": "旧統一の後継本部 9千万円の4LDK",
+      "link": "https://news.yahoo.co.jp/pickup/6605339?source=rss",
       "source": "Yahoo!ニュース",
-      "date": "2026-12-06"
-    },
-    {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6605218?source=rss",
-      "category": "current",
-      "title": "路上に血を流した女性遺体 豊田市",
-      "link": "https://news.yahoo.co.jp/pickup/6605218?source=rss",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     }
   ]
 }

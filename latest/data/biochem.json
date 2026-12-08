@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "id": "riken-https://www.riken.jp/press/2026/20261207_2/index.html",
+      "category": "biochem",
+      "title": "タンパク質合成を担うリボソームに多数の脂質修飾を発見",
+      "link": "https://www.riken.jp/press/2026/20261207_2/index.html",
+      "source": "理化学研究所",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "riken-https://www.riken.jp/press/2026/20261207_1/index.html",
+      "category": "biochem",
+      "title": "網膜に眠る再生能力を呼び覚ます",
+      "link": "https://www.riken.jp/press/2026/20261207_1/index.html",
+      "source": "理化学研究所",
+      "date": "2026-12-07"
+    },
+    {
       "id": "riken-https://www.riken.jp/press/2026/20261204_1/index.html",
       "category": "biochem",
       "title": "遺伝子情報から細胞の特徴を予測",
@@ -15,22 +31,6 @@
       "link": "https://www.riken.jp/press/2026/20261202_2/index.html",
       "source": "理化学研究所",
       "date": "2026-12-02"
-    },
-    {
-      "id": "riken-https://www.riken.jp/press/2026/20261127_1/index.html",
-      "category": "biochem",
-      "title": "エタノール処理で植物が塩害に強くなる仕組みを解明",
-      "link": "https://www.riken.jp/press/2026/20261127_1/index.html",
-      "source": "理化学研究所",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "riken-https://www.riken.jp/press/2026/20261126_2/index.html",
-      "category": "biochem",
-      "title": "生きた細胞内でタンパク質の液滴形成から成熟までを捉える",
-      "link": "https://www.riken.jp/press/2026/20261126_2/index.html",
-      "source": "理化学研究所",
-      "date": "2026-11-26"
     }
   ]
 }

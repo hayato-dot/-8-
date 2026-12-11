@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "id": "riken-https://www.riken.jp/press/2026/20261211_1/index.html",
+      "category": "biochem",
+      "title": "植物独自の二酸化炭素感知の分子機構を解明",
+      "link": "https://www.riken.jp/press/2026/20261211_1/index.html",
+      "source": "理化学研究所",
+      "date": "2026-12-11"
+    },
+    {
       "id": "riken-https://www.riken.jp/press/2026/20261207_2/index.html",
       "category": "biochem",
       "title": "タンパク質合成を担うリボソームに多数の脂質修飾を発見",
@@ -23,14 +31,6 @@
       "link": "https://www.riken.jp/press/2026/20261204_1/index.html",
       "source": "理化学研究所",
       "date": "2026-12-04"
-    },
-    {
-      "id": "riken-https://www.riken.jp/press/2026/20261202_2/index.html",
-      "category": "biochem",
-      "title": "人工冬眠で変わる腸内細菌のバランス",
-      "link": "https://www.riken.jp/press/2026/20261202_2/index.html",
-      "source": "理化学研究所",
-      "date": "2026-12-02"
     }
   ]
 }

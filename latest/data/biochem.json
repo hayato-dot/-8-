@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "id": "riken-https://www.riken.jp/press/2026/20261217_1/index.html",
+      "category": "biochem",
+      "title": "東アジア人に特有のCOVID-19重症化に関連する遺伝子<span style=\"font-style: italic;\">MUC19</span>を同定",
+      "link": "https://www.riken.jp/press/2026/20261217_1/index.html",
+      "source": "理化学研究所",
+      "date": "2026-12-17"
+    },
+    {
       "id": "riken-https://www.riken.jp/press/2026/20261211_1/index.html",
       "category": "biochem",
       "title": "植物独自の二酸化炭素感知の分子機構を解明",
@@ -23,14 +31,6 @@
       "link": "https://www.riken.jp/press/2026/20261207_1/index.html",
       "source": "理化学研究所",
       "date": "2026-12-07"
-    },
-    {
-      "id": "riken-https://www.riken.jp/press/2026/20261204_1/index.html",
-      "category": "biochem",
-      "title": "遺伝子情報から細胞の特徴を予測",
-      "link": "https://www.riken.jp/press/2026/20261204_1/index.html",
-      "source": "理化学研究所",
-      "date": "2026-12-04"
     }
   ]
 }

@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "id": "riken-https://www.riken.jp/press/2026/20261222_1/index.html",
+      "category": "biochem",
+      "title": "脳の神経細胞で抗体とT細胞受容体の遺伝子が共発現することを発見",
+      "link": "https://www.riken.jp/press/2026/20261222_1/index.html",
+      "source": "理化学研究所",
+      "date": "2026-12-22"
+    },
+    {
       "id": "riken-https://www.riken.jp/press/2026/20261217_1/index.html",
       "category": "biochem",
       "title": "東アジア人に特有のCOVID-19重症化に関連する遺伝子<span style=\"font-style: italic;\">MUC19</span>を同定",
@@ -21,14 +29,6 @@
       "category": "biochem",
       "title": "タンパク質合成を担うリボソームに多数の脂質修飾を発見",
       "link": "https://www.riken.jp/press/2026/20261207_2/index.html",
-      "source": "理化学研究所",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "riken-https://www.riken.jp/press/2026/20261207_1/index.html",
-      "category": "biochem",
-      "title": "網膜に眠る再生能力を呼び覚ます",
-      "link": "https://www.riken.jp/press/2026/20261207_1/index.html",
       "source": "理化学研究所",
       "date": "2026-12-07"
     }

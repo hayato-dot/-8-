@@ -1,36 +1,36 @@
 {
   "articles": [
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6607410?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6607529?source=rss",
       "category": "current",
-      "title": "失効免許の流用 33道府県警で確認",
-      "link": "https://news.yahoo.co.jp/pickup/6607410?source=rss",
+      "title": "一般会計歳出151.6兆円 閣議決定",
+      "link": "https://news.yahoo.co.jp/pickup/6607529?source=rss",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6607507?source=rss",
+      "category": "current",
+      "title": "半導体輸出規制 トランプ氏署名へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
       "source": "Yahoo!ニュース",
       "date": "2026-12-24"
     },
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6607408?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6607526?source=rss",
       "category": "current",
-      "title": "競輪24日の開催中止 不正アクセス",
-      "link": "https://news.yahoo.co.jp/pickup/6607408?source=rss",
+      "title": "不適切行為どこから 迷う保育現場",
+      "link": "https://news.yahoo.co.jp/pickup/6607526?source=rss",
       "source": "Yahoo!ニュース",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6607403?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6607516?source=rss",
       "category": "current",
-      "title": "衆院定数削減 野党の懸念置き去り",
-      "link": "https://news.yahoo.co.jp/pickup/6607403?source=rss",
+      "title": "コンゴ首都で洪水 100人超が死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
       "source": "Yahoo!ニュース",
-      "date": "2026-12-24"
-    },
-    {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6607391?source=rss",
-      "category": "current",
-      "title": "露軍への偽装勧誘 タイ人救出要請",
-      "link": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-23"
+      "date": "2026-12-25"
     }
   ]
 }

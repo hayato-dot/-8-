@@ -1,36 +1,36 @@
 {
   "articles": [
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6607645?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6607760?source=rss",
       "category": "current",
-      "title": "訓練の異常性 防衛相に伝達せず",
-      "link": "https://news.yahoo.co.jp/pickup/6607645?source=rss",
+      "title": "新聞販売店から出火か 5人不明",
+      "link": "https://news.yahoo.co.jp/pickup/6607760?source=rss",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6607746?source=rss",
+      "category": "current",
+      "title": "日本海側中心に雪 車立ち往生警戒",
+      "link": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
       "source": "Yahoo!ニュース",
       "date": "2026-12-26"
     },
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6607647?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6607749?source=rss",
       "category": "current",
-      "title": "京成押上線 一部区間で運転再開",
-      "link": "https://news.yahoo.co.jp/pickup/6607647?source=rss",
+      "title": "視察の宿泊先など 蔵内氏が選定か",
+      "link": "https://news.yahoo.co.jp/pickup/6607749?source=rss",
       "source": "Yahoo!ニュース",
       "date": "2026-12-26"
     },
     {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6607641?source=rss",
+      "id": "nhk-https://news.yahoo.co.jp/pickup/6607761?source=rss",
       "category": "current",
-      "title": "マイナ漏えいか 利用者「怖い」",
-      "link": "https://news.yahoo.co.jp/pickup/6607641?source=rss",
+      "title": "高市氏に再選してほしい 吉村氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607761?source=rss",
       "source": "Yahoo!ニュース",
-      "date": "2026-12-26"
-    },
-    {
-      "id": "nhk-https://news.yahoo.co.jp/pickup/6607634?source=rss",
-      "category": "current",
-      "title": "パワハラ受け警察官自殺 2人処分",
-      "link": "https://news.yahoo.co.jp/pickup/6607634?source=rss",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     }
   ]
 }
